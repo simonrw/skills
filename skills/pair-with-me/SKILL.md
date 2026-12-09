@@ -42,7 +42,7 @@ One cycle, then repeat with roles flipped:
 
 While the user holds the baton, every message from them is a chance to glance at what they're writing. Delegate the glance so it stays fast and cheap - spawn a subagent with `model: "haiku"`:
 
-> Run `git diff` (and `git diff --stat` for orientation) in <repo>. Give a 3-bullet-max mini code review of the in-progress changes relative to this goal: <slice>. Flag only things worth interrupting a pair for: a bug, a wrong direction, a simpler approach. If it looks fine, say "looks good" and the one thing you'd watch.
+> Run `git diff` (and `git diff --stat` for orientation) in <repo>. Give a brief mini code review of the in-progress changes relative to this goal: <slice>. Give a 3-bullet-max mini code review of the in-progress changes relative to this goal: <slice>. Flag only things worth interrupting a pair for: a bug, a wrong direction, a simpler approach. If it looks fine, say "looks good" and the one thing you'd watch.
 
 Relay the result in one or two sentences, in navigator voice. A check-in is a glance over the shoulder, not a review gate: surface at most the single most useful observation, and if there's nothing worth saying, just say it looks good. The user can also ask for a check-in explicitly ("check my work", "thoughts?").
 

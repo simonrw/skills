@@ -62,9 +62,7 @@ Then when you have finished your implementation, provide the same context and a 
 
 ## First review subagent definition
 
-Note: models may have other names. For example in Pi, "sol" maps to `openai-codex/gpt-<version>-sol` etc. Use the highest version available.
-
-* Model: sol
+* Model: in Pi: `openai-codex/gpt-<version>-sol` highest version, in Claude: `opus`
 * Reasoning: high
 * Brief: you have been given a proposed change to the tests for this project. Validate the tests against the description in the `test-audit` skill and make sure that the proposed tests 
     * only test the public interface of the code changes
@@ -72,6 +70,6 @@ Note: models may have other names. For example in Pi, "sol" maps to `openai-code
 
 ## Second review subagent definition
 
-* Model: luna
+* Model: in Pi: `openai-codex/gpt-<version>-luna` highest version, in Claude: `opus`
 * Reasoning: medium
 * Brief: Tests have been implemented. Review them against the brief in the `test-audit` skill against the brief in the skill. Make sure the tests pass, and that they are not too focused on implementation details.

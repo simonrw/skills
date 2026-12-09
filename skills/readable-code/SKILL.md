@@ -28,7 +28,7 @@ Minimize concepts and moving parts, not line count. Prefer readable, idiomatic c
 
 ## Output
 
-Don't overly summarize what you've implemented. The code should ideally say for itself. However, if it's a large feature, spanning more than about 100 lines, then provide a concise summary, at most 3 short bullet points. 
+Let the code speak for itself rather than summarizing what you implemented. For a large feature, give a short summary of the main changes. The code should ideally say for itself. However, if it's a large feature, spanning more than about 100 lines, then provide a concise summary, at most 3 short bullet points. 
 
 ## When NOT to be lazy
 
