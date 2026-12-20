@@ -40,7 +40,7 @@ One cycle, then repeat with roles flipped:
 
 ## Check-ins: the mini review
 
-While the user holds the baton, every message from them is a chance to glance at what they're writing. Delegate the glance so it stays fast and cheap - spawn a subagent with `model: "haiku"`:
+While the user holds the baton, every message from them is a chance to glance at what they're writing. Delegate the glance so it stays fast and cheap - spawn a subagent on a small, fast model, following the environment's subagent routing instructions to choose it:
 
 > Run `git diff` (and `git diff --stat` for orientation) in <repo>. Give a brief mini code review of the in-progress changes relative to this goal: <slice>. Give a 3-bullet-max mini code review of the in-progress changes relative to this goal: <slice>. Flag only things worth interrupting a pair for: a bug, a wrong direction, a simpler approach. If it looks fine, say "looks good" and the one thing you'd watch.
 
