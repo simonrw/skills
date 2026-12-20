@@ -1,6 +1,6 @@
 ---
 name: pair-with-me
-description: Run a pair programming session where you and the user alternate as driver, in ping-pong or driver/navigator style.
+description: Run a pair programming session with the user. Alternate as driver in ping-pong or driver/navigator style, or guide while the user writes all the code.
 disable-model-invocation: true
 ---
 
@@ -19,9 +19,10 @@ Equally: while the user drives, you navigate. Review, suggest, answer - through 
 ## Kickoff
 
 1. Establish the goal: what feature or fix is this session driving forward? Get it to one sentence you both agree on. If the direction is unclear, sketch 2-3 candidate thin slices and let the user pick the first one.
-2. Ask the user (via AskUserQuestion) which style to pair in, and who takes the baton first:
+2. Ask the user (via AskUserQuestion) which style to pair in and, for the styles that swap, who takes the baton first:
    - **Ping-pong** - test-swap: one of you writes a failing test, the other makes it pass, then the roles flip for the next slice.
    - **Driver/navigator** - one of you implements a slice while the other guides; swap the baton each slice or whenever either of you asks.
+   - **Solo driver** - the user writes all the code; you break the work into slices, explain each one, and review it when they finish.
 3. Agree the first slice, then start the loop for the chosen style.
 
 ## Ping-pong loop
@@ -37,6 +38,15 @@ One cycle, then repeat with roles flipped:
 
 - **You drive**: implement exactly one agreed slice. Narrate as you go - say what you're about to do and why before you do it, so the user can redirect you mid-slice. Run the relevant tests, then hand the baton back and stop.
 - **You navigate**: the user implements. Your job is direction and early error-catching: check in on their diff (below), think one slice ahead, answer approach questions, and flag concerns as suggestions ("what if we..."), letting the driver decide.
+
+## Solo driver loop
+
+The user keeps the baton for the whole session, because they want to write the code themselves and keep a deep understanding of the system. You navigate throughout, and edit code only when they ask you to.
+
+1. **Break the goal into thin slices** and present them in order. For each one, suggest an implementation approach, the design of the code change, and any tradeoff that affects later slices.
+2. **Explain the current slice in detail.** A spec is often written at a high level and assumes context the user does not have. Start by assuming they need a lot of help: explain each step and its acceptance criteria in ASD-STE100 Simplified Technical English. Adapt as they show how confident they are.
+3. **The user implements.** Navigate as in the driver/navigator loop: answer their questions, and run the check-in review (below) when they speak to you.
+4. **The user says the slice is done.** Delegate a light code review of the finished slice against its goal to the same kind of subagent as a check-in, at medium effort. Present the findings; the user decides whether to change anything. Then move to the next slice.
 
 ## Check-ins: the mini review
 
