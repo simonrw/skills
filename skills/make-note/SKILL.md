@@ -1,6 +1,6 @@
 ---
 name: make-note
-description: When performing a research task, or using the openspec-explore skill, take a note in my personal notion notebook. Or when asked to continue an investigation from a personal note
+description: When performing a research task, take a note in my personal notion notebook. Or when asked to continue an investigation from a personal note
 ---
 
 # Take research notes

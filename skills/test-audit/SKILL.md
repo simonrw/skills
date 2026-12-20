@@ -19,7 +19,7 @@ Reaching for a mock is an indication that we are not testing the right thing. If
 
 Only test "public" methods and functions, that are called from other modules or packages. Do not test implementation details or helper methods - their behaviour and correctness should be proved from tests that exercise them from the public API of the system.
 
-### Pythoh
+### Python
 
 * Don't test methods or functions that start with an underscore "_"
 
@@ -56,7 +56,7 @@ class Foo:
 
 # Review
 
-When you have decided on your implementation, ask for an independant review. Summarise your proposal and provide it to an independant sub-agent, along with this guidance. Then iterate with the review subagent to decide on how to proceed.
+When you have decided on your implementation, ask for an independent review. Summarise your proposal and provide it to an independent sub-agent, along with this guidance. Then iterate with the review subagent to decide on how to proceed.
 
 Then when you have finished your implementation, provide the same context and a summary of what was done to a separate sub-agent also tasked with reviewing the implementation against this brief. Iterate with the second review agent to finalise the tests.
 

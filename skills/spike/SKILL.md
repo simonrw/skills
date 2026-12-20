@@ -9,7 +9,7 @@ A spike is a **standalone throwaway project that answers a question about the ou
 
 The question is always the same shape: *is my assumption about some external thing true?* Does this library support what I need. Does this API behave the way the docs imply. Can these two services actually talk. The only way to know is to make **contact with reality** - run the real thing in isolation and watch what it does.
 
-This is the sibling of a `prototype`, split by what's uncertain. A prototype answers a question about *your own* logic, state model, or UI, and lives inside the host project so the good part lifts back out. A spike answers a question about *someone else's* code or service, lives in a scratch project of its own, and lifts nothing back - only the finding survives. If the uncertainty is your own design, that's a prototype, not a spike.
+A prototype answers a question about *your own* logic, state model, or UI, and lives inside the host project so the good part lifts back out. A spike answers a question about *someone else's* code or service, lives in a scratch project of its own, and lifts nothing back - only the finding survives. If the uncertainty is your own design, that's a prototype, not a spike.
 
 ## What makes it a spike
 
