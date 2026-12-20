@@ -35,5 +35,3 @@ Let the code speak for itself rather than summarizing what you implemented. For 
 Never simplify away: input validation at trust boundaries, error handling that prevents data loss, security measures, accessibility basics, anything explicitly requested. User insists on the full version → build it, no re-arguing.
 
 Never lazy about understanding the problem. The ladder shortens the solution, never the reading. Trace the whole thing first — every file the change touches, the actual flow — before picking a rung. Laziness that skips comprehension to ship a small diff is the dangerous kind: it dresses up as efficiency and ships a confident wrong fix. Read fully, then be lazy.
-
-Though testing is important, look for high-level tests that test multiple features together rather than many low-level unit tests with lots of mocking and fragility.
