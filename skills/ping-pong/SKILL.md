@@ -1,6 +1,7 @@
 ---
 name: ping-pong
 description: Improve a deliverable through agent pair programming. Use when the user wants two subagents with complementary focuses to alternate work, with an independent third reviewer and context-aware handoffs.
+disable-model-invocation: true
 ---
 
 # Ping-pong

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Summarise YouTube"
+  short_description: "Summarise a YouTube video from its URL"
+policy:
+  allow_implicit_invocation: false
