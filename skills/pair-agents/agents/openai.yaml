@@ -1,5 +1,5 @@
 interface:
-  display_name: "Ping Pong"
+  display_name: "Pair Agents"
   short_description: Get agents to pair program
 policy:
   allow_implicit_invocation: false

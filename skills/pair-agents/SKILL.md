@@ -1,10 +1,10 @@
 ---
-name: ping-pong
+name: pair-agents
 description: Improve a deliverable through agent pair programming. Use when the user wants two subagents with complementary focuses to alternate work, with an independent third reviewer and context-aware handoffs.
 disable-model-invocation: true
 ---
 
-# Ping-pong
+# Pair agents
 
 Coordinate two subagents that take turns improving the same deliverable, plus a third subagent that reviews it independently. Work in small, verifiable slices. Each partner inspects the other's work before taking the next turn.
 
