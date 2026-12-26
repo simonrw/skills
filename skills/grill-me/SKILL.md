@@ -27,4 +27,6 @@ Each round the user answers reshapes the tree: settled decisions push the fronti
 
 Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, tools, etc.), dispatch a sub-agent with a fresh context window to find it; don't ask the user for anything you could look up yourself. The _decisions_ are the user's: put each to them and wait.
 
-The session is done when the frontier is empty: every branch of the design tree visited, nothing left silently assumed. Do not act on it until the user confirms you have reached a shared understanding.
+The session is done when the frontier is empty: every branch of the design tree visited, nothing left silently assumed. Then write a **decision summary**: the goal, each decision with its reason and any rejected alternatives that matter, the facts and file paths relied on, and anything deliberately deferred. It must make sense to someone who hasn't seen the conversation.
+
+Do not act on it until the user confirms the summary is right.
